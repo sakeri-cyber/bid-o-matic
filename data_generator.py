@@ -16,12 +16,25 @@ time_of_day = np.concatenate([morning_searches, evening_searches])
 time_of_day = np.clip(time_of_day, 0, 23).astype(int)
 np.random.shuffle(time_of_day)
 
-countries = ['US', 'UK', 'DE', 'FR', 'IT', 'ES', 'NL', 'IN', 'JP', 'AU']
-country_p = [0.35, 0.15, 0.10, 0.10, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05]
+countries = ['UK', 'FR' ,'US', 'IT', 'JP', 'UAE', 'ES', 'NED', 'US', 'US', 'US', 'US', 
+             'US', 'US', 'UK', 'UK', 'UK', 'IT', 'ES', 'ES', 'NZ', 'NZ', 'NZ', 'IN', 'IN', 'IN', 
+             'IN', 'IN', 'IN', 'IN', 'AU', 'AU' , 'AU', 'AU', 'AU', 'AU']
+country_p = [0.06926406926, 0.06060606061, 0.06060606061, 0.04329004329, 0.05194805195, 0.05194805195, 0.04329004329, 0.03463203463, 0.03463203463, 0.02597402597,
+0.03463203463, 0.02597402597, 0.02597402597, 0.01731601732, 0.02164502165, 0.01731601732, 0.01731601732, 0.02597402597, 0.02597402597, 0.01731601732,
+0.02164502165, 0.01298701299, 0.01298701299, 0.02597402597, 0.02597402597, 0.01731601732, 0.01731601732, 0.01731601732, 0.01731601732, 0.01298701299,
+0.03463203463, 0.02597402597, 0.01731601732, 0.01298701299, 0.01298701299, 0.008658008658]
 user_country = np.random.choice(countries, size=NUM_SESSIONS, p=country_p)
 
-cities = ['London', 'Paris', 'New York', 'Rome', 'Tokyo', 'Dubai', 'Barcelona', 'Amsterdam', 'Istanbul', 'Las Vegas']
-city_p = [0.15, 0.15, 0.15, 0.10, 0.10, 0.10, 0.05, 0.05, 0.05, 0.10]
+cities = ['London', 'Paris', 'New York', 'Rome', 'Tokyo', 'Dubai', 'Barcelona', 'Amsterdam', 
+          'Las Vegas', 'Miami', 'Los Angeles' , 'Orlando' , 'San Fransisco' , 'California' , 
+          'Edinburgh' , 'Manchester' , 'Glasgow' , 'Venice' , 'Madrid' , 'Seville' , 'Auckland' , 
+          'Christchurch' , 'Wellington' , 'New Delhi' , 'Mumbai' , 'Bangalore' , 'Chennai' , 
+          'Hyderabad' , 'Kolkata' , 'Pune' , 'Sydney' , 'Melbourne' , 'Brisbane' , 'Perth' , 
+          'Adelaide' , 'Canberra']
+city_p = [0.06926406926, 0.06060606061, 0.06060606061, 0.04329004329, 0.05194805195, 0.05194805195, 0.04329004329, 0.03463203463, 0.03463203463, 0.02597402597,
+0.03463203463, 0.02597402597, 0.02597402597, 0.01731601732, 0.02164502165, 0.01731601732, 0.01731601732, 0.02597402597, 0.02597402597, 0.01731601732,
+0.02164502165, 0.01298701299, 0.01298701299, 0.02597402597, 0.02597402597, 0.01731601732, 0.01731601732, 0.01731601732, 0.01731601732, 0.01298701299,
+0.03463203463, 0.02597402597, 0.01731601732, 0.01298701299, 0.01298701299, 0.008658008658]
 destination_city = np.random.choice(cities, size=NUM_SESSIONS, p=city_p)
 
 num_keywords = 5000
