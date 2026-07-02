@@ -1,0 +1,25 @@
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large Datasets (Parquet files and directories)
+*.parquet
+*.parquet/
+synthetic_search_sessions.parquet
+engineered_features.parquet/
+
+# PySpark / Spark Metadata & Warehouses
+metastore_db/
+derby.log
+spark-warehouse/
+
+# OS-Specific
+.DS_Store
+Thumbs.db
+
+# Keep model weights and charts in the repo for visualization in README
+# (Note: If model weights grow large, they should be moved to Git LFS or external storage)
+!best_rl_agent.pth
+!*.png
